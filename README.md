@@ -1,5 +1,7 @@
 # Monaco Editor Translate 项目介绍
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 
 <img src='./public/firstPage.png' aligh="center" />
 <img src='./public/tips.png' aligh="center" />
